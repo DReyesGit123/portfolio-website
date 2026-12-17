@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# MongoDB credentials
+.env
+.env.*
+!.env.example
+*.env
+
+# Build files
+dist/
+
+# Logs
+*.log
