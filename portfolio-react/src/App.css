@@ -586,32 +586,34 @@ body {
 }
 /* MOBILE NAVBAR */
 
+/* HORIZONTAL SCROLLING MOBILE NAVBAR */
+
 @media (max-width: 650px) {
 
     .navbar {
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        justify-content: flex-start;
         align-items: center;
-        gap: 8px;
-        padding: 10px 12px;
+
+        gap: 30px;
+        padding: 15px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
     }
 
     .navbar-brand {
+        flex-shrink: 0;
         font-size: 18px;
     }
 
     .navbar-links {
         display: flex;
         flex-wrap: nowrap;
-        gap: 20px;
-
-        width: 100%;
-        min-width: 0;
-        overflow-x: auto;
-        overscroll-behavior-x: contain;
-        -webkit-overflow-scrolling: touch;
-
-        padding: 8px 0;
+        flex-shrink: 0;
+        gap: 25px;
     }
 
     .navbar-links a {
@@ -621,12 +623,12 @@ body {
     }
 
     body {
-        padding-top: 100px;
+        padding-top: 60px;
     }
 
     #home,
     #projects,
     #contact {
-        scroll-margin-top: 100px;
+        scroll-margin-top: 60px;
     }
 }
